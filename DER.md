@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/EuricoDCJunior/MyEmployee/master/MyEmployee/Doc/Img/Der.bmp)
