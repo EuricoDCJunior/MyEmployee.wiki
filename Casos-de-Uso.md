@@ -1,0 +1,1 @@
+![](https://github.com/EuricoDCJunior/MyEmployee/blob/master/MyEmployee/Doc/Img/UseCase.png)
